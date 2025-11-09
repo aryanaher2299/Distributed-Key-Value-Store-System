@@ -1,0 +1,41 @@
+Dec 05, 2024 5:42:51 PM client.ClientLogger log
+SEVERE: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused (Connection refused)
+Dec 05, 2024 7:50:30 PM client.ClientLogger log
+SEVERE: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused (Connection refused)
+Dec 05, 2024 8:04:34 PM client.ClientLogger log
+SEVERE: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused (Connection refused)
+Dec 05, 2024 8:05:06 PM client.ClientLogger log
+SEVERE: Error unmarshaling return header; nested exception is: 
+	java.io.EOFException
+Dec 05, 2024 8:05:22 PM client.ClientLogger log
+SEVERE: Error unmarshaling return header; nested exception is: 
+	java.io.EOFException
+Dec 05, 2024 8:07:33 PM client.ClientLogger log
+SEVERE: Error unmarshaling return header; nested exception is: 
+	java.io.EOFException
+Dec 05, 2024 8:11:30 PM client.ClientLogger log
+SEVERE: Error unmarshaling return header; nested exception is: 
+	java.io.EOFException
+Dec 05, 2024 8:11:33 PM client.ClientLogger log
+SEVERE: Connection refused to host: 127.0.0.1; nested exception is: 
+	java.net.ConnectException: Connection refused (Connection refused)
+Dec 05, 2024 8:20:51 PM client.ClientLogger log
+SEVERE: Error unmarshaling return header; nested exception is: 
+	java.io.EOFException
+Dec 05, 2024 8:34:06 PM client.ClientLogger log
+SEVERE: Client failed to connect: KeyValueStore-1111
+Dec 05, 2024 8:34:09 PM client.ClientLogger log
+SEVERE: Client failed to connect: KeyValueStore-1112
+Dec 05, 2024 8:34:14 PM client.ClientLogger log
+SEVERE: Client failed to connect: KeyValueStore-1111
+Dec 05, 2024 8:34:17 PM client.ClientLogger log
+SEVERE: Client failed to connect: KeyValueStore-1111
+Dec 05, 2024 8:34:18 PM client.ClientLogger log
+SEVERE: Client failed to connect: KeyValueStore-1112
+Dec 05, 2024 8:34:40 PM client.ClientLogger log
+SEVERE: Client failed to connect: KeyValueStore-1112
+Dec 05, 2024 8:34:43 PM client.ClientLogger log
+SEVERE: Client failed to connect: KeyValueStore-1111
